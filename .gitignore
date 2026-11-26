@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.env*.local
+.mcp.json
+.vscode/mcp.json
+.figma_node_*.json
+*.tsbuildinfo
